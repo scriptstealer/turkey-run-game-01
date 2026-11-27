@@ -23,4 +23,15 @@
   1-start.jpg 72,772 B; 2-play.jpg 57,492 B; 3-danger.jpg 63,862 B; 4-end.jpg 58,390 B.
 - main.ts proof run: exit 0 twice, outputs byte-identical; dossier.json 369,868 B.
 - Kit checks: see handoff (run after commit).
+- Kit check (with transcripts bundle): 13 passed, 1 failed (thinking_priced —
+  0 usage rows; parent re-bundles with --muse-usage after this run, per pattern),
+  6 skipped, 5 at submission (server-side; all satisfied: repo public, owner.json
+  committed, repo created after open, commit pushed, original files).
+  thinking_reproduces 98.5% authored (632/641), entrypoint main.ts 16 authored lines.
+- Bundle: ~/workspace/makefun/transcripts-turkey-run-game-01.tar.gz, 397,167 B,
+  sha256 f592bde9af1bf2e99f78cc8417f36d924943f2b796e481c01a59e7a5a5f2325e
+  (parent to re-bundle with --muse-usage before submit).
+- Repo: https://github.com/scriptstealer/turkey-run-game-01, commit
+  14c658099ffe1857aa34f5b1e83fa7bd6051606c. About set: homepage
+  https://make.fun/bounty/turkey-run-game-01, topics makefun/ai-agents/bounties/games.
 - NOT submitted — parent submits after attaching usage rows.
